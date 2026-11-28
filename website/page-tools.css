@@ -1,0 +1,88 @@
+#ui-toolbar {
+  max-width: calc(100vw - 24px);
+  margin-bottom: env(safe-area-inset-bottom);
+  line-height: 1.4;
+  border: 1px solid var(--rule);
+  box-shadow: 0 3px 16px #292c3112;
+  background: var(--paper) !important;
+  backdrop-filter: none !important;
+}
+#ui-toolbar button,
+#ui-edit-bar button[title] {
+  padding: 0 !important;
+  min-width: 44px;
+  min-height: 44px;
+}
+#ui-toolbar button {
+  border: 0;
+  background: transparent;
+}
+#ui-toolbar #size-label {
+  font-size: calc(13px * var(--font-scale));
+}
+#ui-toolbar svg,
+#ui-edit-bar svg {
+  flex-shrink: 0;
+}
+#ui-editor-modal {
+  color-scheme: light;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+#ui-editor-modal > div > div:first-child {
+  flex-wrap: wrap;
+  gap: 8px;
+  flex-shrink: 0;
+}
+#ui-editor-modal > div > div:first-child > div {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+#ui-edit-bar {
+  line-height: 1.4;
+  color-scheme: light;
+  background: var(--paper) !important;
+  backdrop-filter: none !important;
+}
+#ui-edit-bar > div,
+#ui-edit-bar > div > div {
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+#ui-edit-bar select {
+  min-height: 44px;
+  color: var(--ink) !important;
+  background: var(--light) !important;
+}
+#border-panel label,
+#border-panel span {
+  color: var(--ink) !important;
+}
+#ui-editor-modal > div,
+#editor-area {
+  background: var(--source) !important;
+  color: var(--paper) !important;
+}
+#editor-area,
+#editor-lines {
+  font-family: var(--mono) !important;
+}
+#editor-lines {
+  color: #b8c0c2 !important;
+  background: #202427 !important;
+}
+#tab-content,
+#tab-styles {
+  color: var(--paper) !important;
+}
+#ui-editor-modal :focus-visible {
+  outline: 3px solid #c4e1f0 !important;
+  outline-offset: -3px;
+}

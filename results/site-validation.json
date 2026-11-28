@@ -1,0 +1,9 @@
+{
+  "result": "pass",
+  "summary_fields": "equal to validated study",
+  "replays": 112,
+  "events_independently_recounted": 4234,
+  "static_unique_ids": 96,
+  "static_label_references_and_local_links": "pass",
+  "scope": "Shipping projection and exact displayed-world replay; not another source acquisition or a replacement for the complete scientific audit"
+}
