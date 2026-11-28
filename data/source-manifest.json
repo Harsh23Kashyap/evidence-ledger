@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2611.31539v1",
+      "bytes": 987368,
+      "sha256": "f2d89e57c0efda9f6d46adbd56e5f8831a1d970b431f776057d85d86e7b7a088",
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/src/2611.31539v1",
+      "bytes": 343392,
+      "sha256": "6022c28a941bd5a741301f8afb91f76413f188a6877f761a7092670c22246fbd",
+      "redistributed": false
+    }
+  ],
+  "code_artifact": "No public author experiment code/data acquired; independent mathematical reconstruction",
+  "simulation": "Independently authored finite model and seed inventory"
+}

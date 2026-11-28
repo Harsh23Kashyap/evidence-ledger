@@ -1,0 +1,21 @@
+{
+  "observed_utc": "2026-11-28T17:33:13.359446+00:00",
+  "reason": "Directed-interval/exact-state authored fixture timing, not policy performance or study outcomes",
+  "old_replicates_per_regime": 512,
+  "new_replicates_per_regime": 128,
+  "old_total": 4096,
+  "new_total": 1024,
+  "old_protocol_sha256": "203f8d2197f105c0f9ca61878aaed478490150a26fb27fa766d93ad0632307ac",
+  "timing_sha256": "1afbf26d18c0fd32ad0499814371432959e48d7b9eb48513fa1685f7384a20d9",
+  "study_outputs_absent": true,
+  "unchanged": [
+    "8 regimes",
+    "7 policies",
+    "budget256",
+    "alpha.1",
+    "target.05",
+    "2000 paired bootstrap",
+    "exact binomial upper<=.125"
+  ],
+  "limitation": "Smaller N changes Monte Carlo precision and the coverage-gate power; no guarantee or rescue if gate/target missed"
+}
