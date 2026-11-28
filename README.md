@@ -4,7 +4,7 @@
 
 Evidence Ledger turns that negative result into an inspectable instrument. Four priced decision strips feed sixteen candidate worlds and their exact retained quality values. A saved replay shows each purchase, transfer and confidence-set change. A separate reader-authored exercise lets you supply a small sequence of blocks and see the update with exact browser rational arithmetic.
 
-- Planned public site: [Evidence Ledger](https://harsh23kashyap.github.io/evidence-ledger/). Publication is recorded in `QUALITY.md` once the hosted site is actually verified.
+- Live site: [Evidence Ledger](https://harsh23kashyap.github.io/evidence-ledger/). Exact-head CI, artifact/served-file checks and performance evidence are recorded in [QUALITY.md](QUALITY.md).
 - [Measured findings](FINDINGS.md), [prospective protocol](PROTOCOL.md), [numerical boundary](NUMERICS.md), [execution chronology](EXECUTION.md).
 - [Complete scientific result](results/study.json), [7,168 saved trajectory receipts](results/trajectories.jsonl.gz), [independent validation](results/validation.json).
 - [Source reading and availability](SOURCE_COVERAGE.md), [licenses](THIRD_PARTY.md), [design contract](UI-SPEC.md).

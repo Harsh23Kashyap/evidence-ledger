@@ -50,8 +50,34 @@ The environment fixtures exposed genuine inherited-helper failures: a blocked st
 
 The simulated reduced-motion fixture reports no errors and manual Next works. It overrides iframe preference APIs/CSS; it is not an OS preference change. Playback remains available. Spoken screen-reader output, physical devices, OS-level reduced-motion settings, print and every rich-text menu remain untested. No full WCAG or spoken-assistive-technology certification is claimed.
 
-## Performance and public delivery
+## Public delivery
 
-Public content, all reachable history and the final 74-path boundary were reviewed before repository creation. The original private QA, paper/source copies and correspondence remain excluded. Repository creation, remote CI, Pages deployment, served-byte proof and official PageSpeed remain pending at this delivery commit. Subsequent measurements will name the exact runtime head and preserve earlier failed or superseded observations.
+The public [repository](https://github.com/Harsh23Kashyap/evidence-ledger) and [Pages site](https://harsh23kashyap.github.io/evidence-ledger/) are delivered. Public content, all reachable history and the final 74-path boundary were reviewed before repository creation. Private QA, paper/source copies and correspondence remain excluded.
+
+The [complete validation and Pages run `46176742890`](https://github.com/Harsh23Kashyap/evidence-ledger/actions/runs/46176742890) succeeded on runtime head `54d960c23cf03016ff00efaf78746be1a467db68`. It passed all 33 scientific fixtures, the complete 7,168-record independent audit with 3,968 rational candidate resolutions, all seven Node fixtures, shipping validation and a deterministic site rebuild before deployment. The scientific result hash remains `70eb4895202b62a655f336cf47d311090ab357ce587825f0b079bc3304252d41`.
+
+At **2026-11-28T18:46:18.050802Z**, all **20 public website files** were fetched anonymously and matched the exact Git tree byte for byte. The actual uploaded Pages tar artifact was downloaded and independently checked: the same 20 files, no private QA or unexpected entries, all exact matches. This count includes public templates/notices as well as runtime-consumed assets; it is not a claim that all 20 are browser requests.
 
 The first remote run, `46176189812` at `a18c68e805b6c112fd8553d555176704622fef0f`, stopped before dependency installation or tests: `ubuntu-latest` resolved to Ubuntu 26.04, where `actions/setup-python` had no Python 3.11.14 build. The official Actions Python version manifest lists exact 3.11.14 for Ubuntu 24.04, so the delivery runner is now pinned to that version. Scientific code, frozen environment requirements, result bytes and the application runtime are unchanged. The failed run is retained; its failure is not reported as a scientific test result.
+
+Run `46176427593` on the supported runner was cancelled as an obsolete delivery head when a reading-boundary sentence was corrected. The final `54d960c` run above completed all checks. No local scientific acquisition was stopped or restarted, and no result was tuned. The copy now distinguishes the completely read paper from the inventoried archive and inspected used sections; unused bibliography/style files remain outside the claimed reading scope.
+
+## Performance
+
+The first official PageSpeed Insights UI report, `x7sxjdu08rj1zwekxvpjul`, measured runtime head `54d960c23cf03016ff00efaf78746be1a467db68` on **29 November 2026 at 00:17:09 IST**, using Lighthouse **13.6.0**. There is no CrUX field dataset for this site in the report.
+
+| Lab metric | Mobile | Desktop |
+|---|---:|---:|
+| Performance | 98 | 100 |
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 100 | 100 |
+| First Contentful Paint | 969 ms | 286 ms |
+| Largest Contentful Paint | 969 ms | 286 ms |
+| Speed Index | 3,821 ms | 539 ms |
+| Total Blocking Time | 0 ms | 0 ms |
+| Displayed Cumulative Layout Shift | 0 | 0 |
+
+The UI rounds paint metrics to 1.0 seconds mobile and 0.3 seconds desktop; the table retains the measured millisecond values supplied by the report. Advisory estimates mention 114 KiB of cache opportunities and 300 ms mobile / 100 ms desktop of render-blocking styles. The score was not rerun unchanged to seek 100. These are single emulated lab sessions, not field-performance or spoken-screen-reader evidence.
+
+The independent coordinating review also fetched the actual CI artifact and all 20 live files at **2026-11-28T18:47:39.187001Z**, confirming byte equality again, and performed a hosted smoke check of the authored buys, full signal, trajectory 002, strongest-control switch and next step. Later documentation-only delivery keeps all 20 public website files identical to this measured runtime boundary; a new runtime change would need a new measurement.
