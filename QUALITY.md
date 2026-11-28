@@ -53,3 +53,5 @@ The simulated reduced-motion fixture reports no errors and manual Next works. It
 ## Performance and public delivery
 
 Public content, all reachable history and the final 74-path boundary were reviewed before repository creation. The original private QA, paper/source copies and correspondence remain excluded. Repository creation, remote CI, Pages deployment, served-byte proof and official PageSpeed remain pending at this delivery commit. Subsequent measurements will name the exact runtime head and preserve earlier failed or superseded observations.
+
+The first remote run, `46176189812` at `a18c68e805b6c112fd8553d555176704622fef0f`, stopped before dependency installation or tests: `ubuntu-latest` resolved to Ubuntu 26.04, where `actions/setup-python` had no Python 3.11.14 build. The official Actions Python version manifest lists exact 3.11.14 for Ubuntu 24.04, so the delivery runner is now pinned to that version. Scientific code, frozen environment requirements, result bytes and the application runtime are unchanged. The failed run is retained; its failure is not reported as a scientific test result.
