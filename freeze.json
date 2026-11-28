@@ -1,0 +1,43 @@
+{
+  "input_commit": "6285fdbefb9a32fd3dd2202158384d29c8cc54ae",
+  "files": {
+    "AMENDMENTS.md": "8383aeaf3fa1cd0c8534f8698b01c596095c72d5dea155b5a74a0aca2c756b0d",
+    "FEASIBILITY.md": "dd9b17e737fabddcb8938cfa047c23951e399219577e816c5452e6625d64386d",
+    "FREEZE_INPUTS.txt": "3af0c3b898009ce1abf68bfc41700147a2eae6adc5502687779ed06860279157",
+    "NUMERICS.md": "cec8f712fbde1bffbe543c88b679ebf2b905438e612671dd63ba6fbdf1e6eb43",
+    "PROTOCOL.md": "f2ee20ac7246d2e992635b495148cc4adb62d54bac7ae0e38eef1dd2e7fa1680",
+    "SOURCE_COVERAGE.md": "9db6bf1c6722a46e380f0672ac27315d65c7fd1749eb5a73bf1a9773e6bf83c2",
+    "analysis/fixture-proof.json": "067c64069a8d1831d437ff669b055f0bb1a56c4d50a018daefd103b5ab7d1d29",
+    "analysis/replicate-amendment.json": "d31bbf174758abf63a6e6dbd27194748e8cbbde8bccf94d906ff8d4b854ad6cb",
+    "data/replay-ids.json": "806750b5da5661665c3be0b4cf402f072cce66e63737b4657cff331cafc48cee",
+    "data/source-manifest.json": "f8f16d044b12918e44468cbf240774a83957963b0e86383cb3e4b4422d019785",
+    "data/trajectory-ids.json": "eda4d37b7941100d3a16f4abbd0fee87839da497c1562c490200a0d8c8e67abd",
+    "history/PROTOCOL_512.md": "203f8d2197f105c0f9ca61878aaed478490150a26fb27fa766d93ad0632307ac",
+    "history/fixture-proof-512.json": "1afbf26d18c0fd32ad0499814371432959e48d7b9eb48513fa1685f7384a20d9",
+    "requirements.lock": "abaa4f4f418884388ac3c5a6a1dfb641c5ce6c3b46225347e05939cab643a700",
+    "requirements.txt": "abaa4f4f418884388ac3c5a6a1dfb641c5ce6c3b46225347e05939cab643a700",
+    "scripts/fixture_proof.py": "0430817b5356b8a239b33548ba19bf072ccaa45a8f964931ac91631d29cfb627",
+    "scripts/freeze.py": "aea561ab29e69b47845cfcf6fdc2e6749a4a01e7759b484dd48a355f873b2e37",
+    "scripts/prepare.py": "72ee5444210fc1ff65495fe112cc32734cc984b566e8663960348b2648e8f7d5",
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/audit_precision.py": "d37713b5cfe219bbc52c6432ba8ba863cd079e6f853cb453be1f1aeb503c64bc",
+    "src/core.py": "e41f1f833113b187774792d37e2f1b5584c41d5c6493bb152d3f383537baeea8",
+    "src/data.py": "64545a5303a4d7877f373f4677153714281ff4440d554f57069c487ce3124f7d",
+    "src/evaluate.py": "b5a39290852a5250465170b747af29eac6875a6425417b11b248e5e6f5ba1820",
+    "src/experiment.py": "4f128bb661b57e1c7a980a483831689161b587d05550fba726856dc8e6c1c74b",
+    "src/freeze.py": "48b612d144a17f57157eb47a8759fa87c86376b4f9809e76cc985adc7fab7c88",
+    "src/independent.py": "208b7596233e8c5ae69815e82c633e43dcd28cc109ea56b4f6f40477448da839",
+    "src/precision.py": "2297c3541cf31b40619f3ed872e9c5756fd587658b4de9d5774bbc5d504b3b85",
+    "src/study.py": "97e1c0af2529e1507496f93344ffb498e9dcb5e995efb490c85c8afd480a9cfa",
+    "src/validate_results.py": "f86b4949f0a553e0d74e5da90cf4c43e0ae6642004150fa4160669df61aec54e",
+    "tests/test_core.py": "dba224f87b600c800b352a73345c0780b6ef5052d4b481583b1e23dc7b504e1a",
+    "tests/test_integrity.py": "a2fe6d044f16b62c6c59a5268420bad52ccacf3592c88a74fb2edb1b9bc8956a"
+  },
+  "environment": {
+    "python": "3.11.14",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.16.3"
+    }
+  }
+}
