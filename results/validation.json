@@ -1,0 +1,11 @@
+{
+  "result": "pass",
+  "scope": "Independent exact-input, saved-observation, policy and rational-confidence replay; no model or study acquisition",
+  "rows": 7168,
+  "regimes": 8,
+  "policies": 7,
+  "bootstrap_draws": 2000,
+  "rational_candidate_resolutions": 3968,
+  "scientific_paths": 31,
+  "study_sha256": "70eb4895202b62a655f336cf47d311090ab357ce587825f0b079bc3304252d41"
+}

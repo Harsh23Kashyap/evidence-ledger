@@ -1,0 +1,12 @@
+papers/
+sources/
+analysis/local/
+.venv/
+node_modules/
+.env
+.env.*
+.claude/
+website/qa/
+__pycache__/
+*.py[cod]
+.DS_Store
