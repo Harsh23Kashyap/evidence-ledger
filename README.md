@@ -11,7 +11,7 @@ Evidence Ledger turns that negative result into an inspectable instrument. Four 
 
 ## Scope
 
-This is independently written work based on Cho, Lindon and Kallus, [Agent Evaluation Without Ground Truth: A Null Proportion Perspective](https://arxiv.org/abs/2611.31539v1). The selected paper and acquired manuscript archive were read completely. No runnable author experiment code or data was acquired, so this does not claim to reproduce its original agent trajectories, multi-step rollout LP, NetworkX runtime experiment or Figure 1.
+This is independently written work based on Cho, Lindon and Kallus, [Agent Evaluation Without Ground Truth: A Null Proportion Perspective](https://arxiv.org/abs/2611.31539v1). The selected 47-page paper was read completely. The six-member manuscript archive was inventoried and its used equation, availability and README sections inspected; unused bibliography/style files were not read or executed. No runnable author experiment code or data was acquired, so this does not claim to reproduce its original agent trajectories, multi-step rollout LP, NetworkX runtime experiment or Figure 1.
 
 The baseline is the paper’s shared-wealth recurrence and confidence inversion. The extension tests one-step exact-width gain per observation cost against six controls. The eight authored regimes vary signal scale, information-cost alignment and label dependence. Every policy receives 256 cost units, the same hidden setup and fresh global-epoch draws. Optional stopping, shared wealth and post-hoc nonnegative quality weights are existing paper properties, not proposed advances.
 
