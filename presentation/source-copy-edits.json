@@ -1,0 +1,26 @@
+{
+  "baseline": "c754e9574ab5486334e14d9e73c0782c1b638eff",
+  "workflow": ".github/workflows/presentation-refresh.yml",
+  "files": {
+    "README.md": {
+      "before": "a9d179ca686f029814e4cd7e43e7d44ad2d2c5bc7f1fe11d5a790846c80f0351",
+      "after": "618d318d6da24bd7905fe6107ee4b5df6af49ed555b020d0cebd186eac45ba45"
+    },
+    "THIRD_PARTY.md": {
+      "before": "0c212e8ea4142b664366c13648d72417ad6e582a126a176ac7cfbed59a8588f3",
+      "after": "d044afcd9e87fd8fb8af8a02d2ee5dafd4be596fcac384dbeae797e0c4038711"
+    },
+    "ui-src/template.html": {
+      "before": "0dca48f88b7538bb2781e377fac009ebaa7d854f4ad79accdb37fb377ad95d19",
+      "after": "12481f920120f736775774c0334a430f13a85da14ad2738b6380e1f8b127851b"
+    },
+    "website/index.html": {
+      "before": "31375ad1e4bcdeee4471688844bd2477199c0b62ae1841dabbb400011ec40a6a",
+      "after": "52e27a9dc9491034721b48d8aa4e44d68d612795fe3a31dd0a3f23ed2b804a4c"
+    },
+    "website/shell.html": {
+      "before": "34c2ef3ef4d6b4a463c3d75d283b4c4cd7697997c61aaca2df9ef37e652677c9",
+      "after": "fb92e761bdc61d3228ceb4a42e5df317572780ad0c0f03cfd74f69dc72d976e0"
+    }
+  }
+}
