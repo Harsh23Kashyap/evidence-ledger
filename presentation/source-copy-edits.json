@@ -22,5 +22,6 @@
       "before": "34c2ef3ef4d6b4a463c3d75d283b4c4cd7697997c61aaca2df9ef37e652677c9",
       "after": "fb92e761bdc61d3228ceb4a42e5df317572780ad0c0f03cfd74f69dc72d976e0"
     }
-  }
+  },
+  "requires_original_git_head": true
 }

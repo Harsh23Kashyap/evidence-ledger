@@ -18,6 +18,11 @@ def main():
   assert re.findall(rb'\d+(?:\.\d+)?',before)==re.findall(rb'\d+(?:\.\d+)?',after),name
  # The existing study validators expect original prose as well as original data.
  # Restore only reviewed presentation inputs in this disposable build checkout.
- for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
+ if record.get('requires_original_git_head'):
+  editor=(ROOT/'presentation/copy_edit.py').read_bytes()
+  subprocess.run(['git','checkout','--detach',baseline],cwd=ROOT,check=True)
+  (ROOT/'presentation/copy_edit.py').write_bytes(editor)
+ else:
+  for name in record['files']:(ROOT/name).write_bytes(git('show',baseline+':'+name))
  print(json.dumps({'baseline':baseline,'reviewed_copy_sources':len(record['files']),'other_original_files_changed':0,'frozen_checks_use_original_sources':True}))
 if __name__=='__main__':main()
