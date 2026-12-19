@@ -114,6 +114,12 @@ def main():
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
+        # Keep the upgraded theme readable without changing original study sources.
+        if path == root/"upgraded/index.html":
+            theme_style = '<style id="reviewed-theme-contrast">body.dark input[type="number"]{background:#303539;color:#f1eeee}body.dark caption{color:#c4cbd4}</style>'
+            if "reviewed-theme-contrast" not in new:
+                assert "</head>" in new
+                new=new.replace("</head>",theme_style+"</head>",1)
         if new!=old:
             changes.append({'path':str(path.relative_to(root)),'before':digest(path),'after':hashlib.sha256(new.encode()).hexdigest()})
             path.write_text(new)
@@ -127,5 +133,5 @@ def main():
         if any(k.endswith('.html') for k in files):
             for name in files: files[name]=digest(path.parent/name)
             path.write_text(json.dumps(data,indent=2)+'\n')
-    print(json.dumps({'html_changes':changes,'scope':'Reviewed text edits only; scripts, data, figures, controls and research numbers preserved.'}))
+    print(json.dumps({'html_changes':changes,'scope':'Reviewed interface text and theme contrast only; scripts, data, figures and research numbers preserved.'}))
 if __name__=='__main__': main()
