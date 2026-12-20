@@ -132,6 +132,7 @@ def main():
     changes=[]
     for path in sorted(root.rglob('*.html')):
         old=path.read_text();new=CopyEditor(old).edited()
+        new=new.replace('<h1>A priced observation.<br>A wider conclusion.</h1>', '<h1>Which observations fit the budget?</h1>')
         if path.name == "index.html": new=visible_focus(new)
         # Keep the upgraded theme readable without changing original study sources.
         if path == root/"upgraded/index.html":
