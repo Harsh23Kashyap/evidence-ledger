@@ -21,6 +21,9 @@ The loss is the hull width of the exact retained quality set, with empty sets as
 
 Use Python **3.11.14**, NumPy **2.4.6** and SciPy **1.16.3** for the sealed scientific audit. The validator checks these versions; a different environment is a different execution condition.
 
+
+For the commands below, first use the isolated research checkout described in the [reproduction guide](presentation/REPRODUCING.md). This branch also contains maintained website and publishing changes.
+
 ```sh
 python3.11 -m venv .venv
 .venv/bin/pip install -r requirements.lock
