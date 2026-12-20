@@ -19,6 +19,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Prepare original inputs for frozen validation
+        run: python3 presentation/check_copy_inputs.py
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11.14'
